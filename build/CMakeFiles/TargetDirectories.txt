@@ -1,0 +1,10 @@
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/CMakeFiles/tttcore.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/CMakeFiles/tttplayer.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/CMakeFiles/test.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/CMakeFiles/edit_cache.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/tests/CMakeFiles/test_my_player.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/tests/CMakeFiles/test_stats.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/tests/CMakeFiles/test.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/tests/CMakeFiles/edit_cache.dir
+/mnt/c/spbpu/programming/cpp/programs/sem2/tictactoe-course-master/build/tests/CMakeFiles/rebuild_cache.dir
